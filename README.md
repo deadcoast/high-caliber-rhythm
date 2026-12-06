@@ -1,9 +1,9 @@
-          # DOWNBEAT
+# DOWNBEAT
 
 Cel-shaded cyberpunk FPS rhythm game / aim trainer. Greybox build: the backend is real, every visual is a
 placeholder tracked in `ASSETS.register.md`.
 
-```
+```txt
 core/     Rust game model (clock, BPM-space charts, judge, scoring, replays, analyser, tracks, simulator) + Godot bindings + wasm ABI
 godot/    Godot 4.7 project: rooms, player, enemies, the boss, HUD, results, menu, Range, Any Song, replays, ghosts, levels
 web/      chart editor: Svelte 5 over the wasm core (song analysis, path, patterns, boss phases, cues, timeline, rating, bot)
@@ -16,11 +16,12 @@ tools/    build.ps1 / build.sh: one command, builds the extension and stages it;
 
 Requires Rust (stable) and Godot 4.7.x. No Unity, no Unreal.
 
-```powershell
+```ps1
 .\tools\build.ps1 -Test -Smoke       # Windows: build core, stage dll, engine tests, headless autoplay run
 .\tools\build.ps1 -Run -Bpm 128      # build, then launch the warmup
 ```
-```bash
+
+```ps1
 tools/build.sh --test --smoke        # Linux/macOS
 tools/build.sh --run --bpm=174
 ```
@@ -55,7 +56,7 @@ Up/Down halve/double the BPM, `[`/`]` ±0.5, Space skips 8 bars), `Enter` builds
 
 ## Verify the model without the engine
 
-```
+```ps1
 cd core
 cargo test                                  # 54 tests (core); cd ../server && cargo test for the API (10)
 cargo run --bin dbsim -- --sweep            # bot plays the warmup at 90 / 128 / 174 BPM
