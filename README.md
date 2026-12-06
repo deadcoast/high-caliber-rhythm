@@ -91,7 +91,7 @@ briefs. Every chart is in the editor's format, encounters on the song's sections
 (tested).
 
 | Level | Track | Rooms | Set pieces |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 NIGHT MARKET 132 | A minor, 88 bars | street → atrium → platform | lights on the chorus, a train through the platform on the drop |
 | 2 UNDERTOW 150 | D minor, half-time kick, 88 bars | underpass → lobby | the water rises through the build, lights on the chorus and the drop |
 | 3 SKYLINE 168 | E minor, 120 bars, three boss sections | rooftop → helipad | the crane rises on the break; THE CRANE, three phases: gun pods, searchlights, the core |
